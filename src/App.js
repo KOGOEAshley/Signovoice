@@ -8,12 +8,12 @@ import Login         from './pages/Login';
 import Register      from './pages/Register';
 import Profile       from './pages/Profile';
 import Moore         from './pages/Moore';
-import History       from './pages/History';
 import SignLanguage  from './pages/SignLanguage';
 import Terrain       from './pages/Terrain';
 import Learn         from './pages/Learn';
 import Quiz          from './pages/Quiz';
 import Help          from './pages/Help';
+import Progress from './pages/Progress';
 
 function PrivateRoute({ children }) {
   const { user, loading } = useAuth();
@@ -42,7 +42,7 @@ function App() {
                 <Route path="/" element={<PrivateRoute><Home/></PrivateRoute>}/>
                 <Route path="/profile"      element={<PrivateRoute><Profile/></PrivateRoute>}/>
                 <Route path="/moore"        element={<PrivateRoute><Moore/></PrivateRoute>}/>
-                <Route path="/history"      element={<PrivateRoute><History/></PrivateRoute>}/>
+                <Route path="/progress" element={<PrivateRoute><Progress/></PrivateRoute>}/>
                 <Route path="/sign-language"element={<PrivateRoute><SignLanguage/></PrivateRoute>}/>
                 <Route path="/terrain"      element={<PrivateRoute><Terrain/></PrivateRoute>}/>
                 <Route path="/learn"        element={<PrivateRoute><Learn/></PrivateRoute>}/>

@@ -15,7 +15,7 @@ export default function Sidebar() {
     { icon:'📚', label:'Apprendre',           path:'/learn'         },
     { icon:'🎯', label:'Quiz',                path:'/quiz'          },
     { icon:'🤟', label:'Langue des signes',   path:'/sign-language' },
-    { icon:'📋', label:'Historique',          path:'/history'       },
+    { icon:'📊', label:'Ma progression', path:'/progress' },
   ];
 
   return (

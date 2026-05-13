@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import api from '../config/api';
+import Sidebar from '../components/Sidebar';
 
 export default function History() {
   const { user }                          = useAuth();
@@ -92,8 +93,9 @@ export default function History() {
   };
 
   return (
+    
     <div style={S.page}>
-
+        
       {/* Header */}
       <div style={S.header}>
         <button onClick={() => view === 'detail' ? setView('list') : navigate('/')} style={S.backBtn}>

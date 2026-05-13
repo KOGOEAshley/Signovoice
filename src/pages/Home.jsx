@@ -14,6 +14,7 @@ export default function Home() {
     { icon:'🌍', title:'Module Mooré', desc:'Traduction français ↔ Mooré avec phonétique', badge:'🇧🇫 Exclusif', badgeBg:'#EAF3DE', badgeColor:'#3B6D11', bg:'#FFFFFF', border: T.border, path:'/moore', featured:false },
     { icon:'🤟', title:'Langue des signes', desc:'Détection par caméra — alphabet ASL en temps réel', badge:'Caméra', badgeBg:'#FBEAF0', badgeColor:'#993556', bg:'#FFFFFF', border: T.border, path:'/sign-language', featured:false },
     { icon:'📚', title:'Apprendre & Quiz', desc:'Apprenez l\'alphabet ASL et testez vos connaissances', badge:'65% complété', badgeBg:'#FAEEDA', badgeColor:'#854F0B', bg:'#FFFFFF', border: T.border, path:'/learn', featured:false },
+    { icon:'📊', title:'Ma progression', desc:'Suivez votre avancement dans l apprentissage des signes', badge:'Nouveau', badgeBg:'#EEF2FF', badgeColor:'#4F46E5', path:'/progress' },
   ];
 
   const navItems = [
@@ -23,7 +24,7 @@ export default function Home() {
     { icon:'📚', label:'Apprendre',           path:'/learn',        active:false },
     { icon:'🎯', label:'Quiz',                path:'/quiz',         active:false },
     { icon:'🤟', label:'Langue des signes',   path:'/sign-language',active:false },
-    { icon:'📋', label:'Historique',          path:'/history',      active:false },
+    
   ];
 
   return (
